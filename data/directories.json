@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "scoring_model": {
     "description": "5-star ROI rating combining SEO/traffic benefit (60%: DR authority + real link attribute + traffic) and submission cost/friction (40%: free vs badge vs paid + captcha/2FA/wait friction).",
     "tiers": {
@@ -163,22 +163,22 @@
       "dr_min": 73,
       "dr_max": 77,
       "dr_source": "PingSold / DotMirror",
-      "link_type": "dofollow",
+      "link_type": "dofollow_conditional",
       "pricing": "free_queue_paid_fast",
-      "pricing_detail": "Free waiting queue; paid skip-the-line optional",
+      "pricing_detail": "Free waiting line (months wait; score >=10 to stay live, >=20 for dofollow); Fast-track $19.99 / Skip $39.99",
       "requirements": {
         "registration": true,
         "badge_required": false,
-        "captcha_or_2fa": true,
+        "captcha_or_2fa": false,
         "no_ai_submission": false,
         "typical_wait": "Several weeks free queue"
       },
       "bot_automation": "manual_required",
       "stars": 5,
       "status": "active",
-      "verified_at": "2026-12-13",
-      "notes_en": "High-DR indie directory with real maker traffic. Registration uses Turnstile or Google OAuth 2FA so submit manually.",
-      "notes_zh": "高 DR 且独立开发社区流量真实的发布板。邮箱注册带 Turnstile / Google OAuth 需 2FA，需手动提交。"
+      "verified_at": "2026-12-14",
+      "notes_en": "DR 77 indie launchpad (Google OAuth works). Verified 2026-12-14: free line waits months, needs launch-day upvote score >=10 to stay published (otherwise permanently removed from free line) and >=20 for dofollow; some products are ineligible for free line.",
+      "notes_zh": "DR 77 独立开发发布板（Google OAuth 可直接登录）。2026-12-14 实测：免费队列需排数月，上线日票分 <10 会永久移出免费队列，≥20 才给 dofollow，且部分产品无免费资格。"
     },
     {
       "id": "tinylaunch",
@@ -191,22 +191,22 @@
       "dr_min": 72,
       "dr_max": 75,
       "dr_source": "PingSold / DotMirror",
-      "link_type": "dofollow",
+      "link_type": "dofollow_conditional",
       "pricing": "free_with_badge",
-      "pricing_detail": "Free launch queue; badge unlocks dofollow",
+      "pricing_detail": "Free with badge (1 active free launch/account; dofollow if Top 3); Premium $39",
       "requirements": {
         "registration": true,
         "badge_required": true,
-        "captcha_or_2fa": true,
+        "captcha_or_2fa": false,
         "no_ai_submission": false,
         "typical_wait": "1–3 weeks free queue"
       },
-      "bot_automation": "manual_required",
+      "bot_automation": "badge_then_auto",
       "stars": 5,
       "status": "active",
-      "verified_at": "2026-12-13",
-      "notes_en": "Strong DR indie launchpad with free dofollow via badge. Login relies on Google OAuth 2FA.",
-      "notes_zh": "高 DR 独立开发发布板，挂 Badge 可免费获 dofollow；登录需本人确认 Google OAuth 2FA。"
+      "verified_at": "2026-12-14",
+      "notes_en": "High-DR indie launch board (Google OAuth works smoothly). Verified 2026-12-13: free tier allows 1 active free launch per account at a time and requires badge + Top 3 ranking for dofollow.",
+      "notes_zh": "高 DR 独立开发发布板（Google OAuth 可直接登录）。2026-12-13 实测：每账号同一时间仅限 1 个免费排期，且需挂徽章并进前三才给 dofollow。"
     },
     {
       "id": "codehype",
@@ -225,16 +225,16 @@
       "requirements": {
         "registration": true,
         "badge_required": true,
-        "captcha_or_2fa": true,
+        "captcha_or_2fa": false,
         "no_ai_submission": false,
-        "typical_wait": "1–2 weeks"
+        "typical_wait": "Free queue (~5 months) / Plus $15"
       },
-      "bot_automation": "manual_required",
+      "bot_automation": "badge_then_auto",
       "stars": 5,
       "status": "active",
-      "verified_at": "2026-12-13",
-      "notes_en": "High DR AI directory offering free dofollow with badge. Submission form is gated by Cloudflare Turnstile.",
-      "notes_zh": "高 DR AI 目录站，挂 Badge 可免费给 dofollow；提交页有 Cloudflare Turnstile 校验需手动过验。"
+      "verified_at": "2026-12-14",
+      "notes_en": "DR 74 launch platform (Google OAuth works). Verified 2026-12-14: requires embedding the per-product official SVG badge to unlock free dofollow launch; free queue currently schedules ~5 months out.",
+      "notes_zh": "DR 74 发布平台（Google OAuth 可直接登录）。2026-12-14 实测跑通：需挂专属产品官方 SVG 徽章验证所有权即可免费解锁 dofollow，当前免费队列约排 5 个月。"
     },
     {
       "id": "betterlaunch",
@@ -247,9 +247,9 @@
       "dr_min": 70,
       "dr_max": 70,
       "dr_source": "Public directory trackers",
-      "link_type": "dofollow",
+      "link_type": "dofollow_conditional",
       "pricing": "free_with_badge",
-      "pricing_detail": "Free with footer Featured badge",
+      "pricing_detail": "Free (requires DR >= 10, up to 3 free/account; dofollow if Top 3 weekly); Boost $9 / Highlight $19",
       "requirements": {
         "registration": true,
         "badge_required": true,
@@ -260,9 +260,9 @@
       "bot_automation": "badge_then_auto",
       "stars": 5,
       "status": "active",
-      "verified_at": "2026-12-13",
-      "notes_en": "Fast approval with dedicated /p/<slug> product page. Keep the Featured badge live in footer.",
-      "notes_zh": "审核快、提供专属 /p/<slug> 产品详情页；需在官网页脚保留 Featured 徽章。"
+      "verified_at": "2026-12-14",
+      "notes_en": "Fast submission with dedicated /p/<slug> page. Verified 2026-12-13: free tier now requires verified DR >= 10, caps at 3 free products/account, and only grants dofollow if Top 3 in launch week.",
+      "notes_zh": "审核快、提供专属 /p/<slug> 详情页。2026-12-13 实测：免费档现要求官网 DR ≥ 10、每账号限 3 个免费产品，且仅周榜前 3 名给 dofollow。"
     },
     {
       "id": "saasfame",
@@ -277,20 +277,20 @@
       "dr_source": "Official / SaaSFame",
       "link_type": "dofollow",
       "pricing": "free_with_badge",
-      "pricing_detail": "Free submission with badge/verification",
+      "pricing_detail": "Free with badge (requires Ahrefs DR >= 10, up to 180-day review); Basic $19.9 / Pro $49.9",
       "requirements": {
         "registration": true,
         "badge_required": true,
-        "captcha_or_2fa": true,
+        "captcha_or_2fa": false,
         "no_ai_submission": false,
         "typical_wait": "1–2 weeks"
       },
       "bot_automation": "manual_required",
       "stars": 4,
       "status": "active",
-      "verified_at": "2026-12-13",
-      "notes_en": "High DR SaaS directory; blocked by CAPTCHA/Turnstile during automated attempts, worth manual submission.",
-      "notes_zh": "高 DR SaaS 目录站；提交受人机验证码限制，适合批量人工补交。"
+      "verified_at": "2026-12-14",
+      "notes_en": "DR 72 SaaS directory (Google OAuth works). Verified 2026-12-14: free plan enforces Ahrefs DR >= 10 check before submission, requires permanent badge, and reviews within 180 days.",
+      "notes_zh": "DR 72 SaaS 目录（Google OAuth 可直接登录）。2026-12-14 实测：免费档提交前强制校验 Ahrefs DR ≥ 10，需永久挂徽章，审核周期最长 180 天。"
     },
     {
       "id": "tap4-ai",
@@ -304,8 +304,8 @@
       "dr_max": 72,
       "dr_source": "DomainRank / SmolLaunch",
       "link_type": "dofollow",
-      "pricing": "free_with_badge",
-      "pricing_detail": "Free with reciprocal link / paid fast-track",
+      "pricing": "paid_only",
+      "pricing_detail": "Paid submission only: $10 (4000 credits) (verified 2026-12-13)",
       "requirements": {
         "registration": true,
         "badge_required": true,
@@ -313,12 +313,12 @@
         "no_ai_submission": false,
         "typical_wait": "1–2 weeks"
       },
-      "bot_automation": "badge_then_auto",
-      "stars": 4,
-      "status": "active",
+      "bot_automation": "excluded_paid",
+      "stars": 2,
+      "status": "paid_wall",
       "verified_at": "2026-12-13",
-      "notes_en": "Well-known open-source AI directory network with solid DR and real AI tool search traffic.",
-      "notes_zh": "知名 AI 导航站，DR 扎实且有一定 AI 工具类自然搜索流量，支持互链免费提交。"
+      "notes_en": "Verified 2026-12-13: proactive submission now requires $10 (4000 credits) paid listing; no free backlink-exchange form.",
+      "notes_zh": "2026-12-13 实测：主动提交已仅剩 $10（4000 credits）付费通道，无免费互链提交入口。"
     },
     {
       "id": "startup-fast",
@@ -331,9 +331,9 @@
       "dr_min": 56,
       "dr_max": 74,
       "dr_source": "DomainRank / ScrollLaunch",
-      "link_type": "dofollow",
+      "link_type": "dofollow_conditional",
       "pricing": "free_with_badge",
-      "pricing_detail": "Free with Powered-by badge",
+      "pricing_detail": "Free with badge (dofollow only if Top 3 on launch day); Premium $19",
       "requirements": {
         "registration": true,
         "badge_required": true,
@@ -344,9 +344,9 @@
       "bot_automation": "badge_then_auto",
       "stars": 4,
       "status": "active",
-      "verified_at": "2026-12-13",
-      "notes_en": "Popular indie launchpad (~70-74 DR3, ~56 under Ahrefs DR4 traffic-weighted model). Easy badge-verified free listing.",
-      "notes_zh": "热门独立开发目录（传统 DR 70–74，Ahrefs DR4 流量加权约 56），挂页脚徽章即可快速免费上线。"
+      "verified_at": "2026-12-14",
+      "notes_en": "High-DR launch board, but verified 2026-12-13 that free tier requires displaying their badge AND ranking Top 3 on launch day for a dofollow backlink.",
+      "notes_zh": "高 DR 发布板，但 2026-12-13 实测免费档需同时满足「挂页脚徽章 + 发布日排名前 3」才给 dofollow。"
     },
     {
       "id": "aiwith-me",
@@ -360,8 +360,8 @@
       "dr_max": 68,
       "dr_source": "ScrollLaunch / SaaSCity",
       "link_type": "dofollow",
-      "pricing": "free_with_badge",
-      "pricing_detail": "Free reciprocal link or paid listing",
+      "pricing": "paid_only",
+      "pricing_detail": "Paid only: $26.9 one-time or $39.9/mo (verified 2026-12-13)",
       "requirements": {
         "registration": false,
         "badge_required": true,
@@ -369,12 +369,12 @@
         "no_ai_submission": false,
         "typical_wait": "1–2 weeks"
       },
-      "bot_automation": "badge_then_auto",
-      "stars": 4,
-      "status": "active",
+      "bot_automation": "excluded_paid",
+      "stars": 2,
+      "status": "paid_wall",
       "verified_at": "2026-12-13",
-      "notes_en": "Established AI directory with steady DR 57-65 range. Accepts footer text link exchange.",
-      "notes_zh": "老牌 AI 导航站，DR 长期稳定在 57–65 区间，支持页脚文字友链互换。"
+      "notes_en": "Verified 2026-12-13: submit page only offers paid options ($26.9 one-time or $39.9/mo).",
+      "notes_zh": "2026-12-13 实测：提交页仅剩付费选项（单次 $26.9 或包月 $39.9），已转付费墙。"
     },
     {
       "id": "seewhatnewai",
@@ -462,15 +462,15 @@
     },
     {
       "id": "betapage",
-      "name": "BetaPage / PitchWall",
-      "domain": "betapage.co",
-      "url": "https://betapage.co/",
-      "submit_url": "https://betapage.co/submit-startup",
+      "name": "PitchWall (formerly BetaPage)",
+      "domain": "pitchwall.co",
+      "url": "https://pitchwall.co/",
+      "submit_url": "https://pitchwall.co/submit",
       "category": "Startup Directory",
-      "dr_display": "53–58",
-      "dr_min": 53,
-      "dr_max": 58,
-      "dr_source": "AllDirectories / BuiltByIndies",
+      "dr_display": "70",
+      "dr_min": 70,
+      "dr_max": 70,
+      "dr_source": "PitchWall / Ahrefs",
       "link_type": "dofollow",
       "pricing": "free",
       "pricing_detail": "Free startup submission; paid fast-track optional",
@@ -479,14 +479,14 @@
         "badge_required": false,
         "captcha_or_2fa": true,
         "no_ai_submission": false,
-        "typical_wait": "1–3 weeks"
+        "typical_wait": "30+ days free queue"
       },
       "bot_automation": "manual_required",
       "stars": 4,
       "status": "active",
       "verified_at": "2026-12-13",
-      "notes_en": "Long-running startup directory without mandatory footer badge; CAPTCHA protected.",
-      "notes_zh": "老牌初创产品目录，不强制挂回链徽章，但带人机验证需手动提交。"
+      "notes_en": "BetaPage rebranded to PitchWall (pitchwall.co/submit). Verified 2026-12-13: Free Launch gives a DR 70 dofollow backlink with 30+ day review wait; OAuth login only (GitHub/Google/Microsoft/Discord).",
+      "notes_zh": "原 BetaPage 已更名为 PitchWall（pitchwall.co/submit）。2026-12-13 实测跑通：Free Launch 免费给 DR 70 dofollow 外链（审核 30 天+），仅支持 OAuth 登录（GitHub/Google 等）。"
     },
     {
       "id": "agentwork-tools",
@@ -1355,6 +1355,34 @@
       "verified_at": "2026-12-13",
       "notes_en": "Small niche app/partner link exchange rather than a public directory; negligible authority boost.",
       "notes_zh": "非公开高权目录，偏小站互链，对 DR 拉升作用微弱，不推荐新站泛交。"
+    },
+    {
+      "id": "tinyshelf",
+      "name": "TinyShelf",
+      "domain": "tinyshelf.co",
+      "url": "https://www.tinyshelf.co/",
+      "submit_url": "https://www.tinyshelf.co/",
+      "category": "Indie & AI Directory",
+      "dr_display": "75",
+      "dr_min": 75,
+      "dr_max": 75,
+      "dr_source": "TinyLaunch cross-promo",
+      "link_type": "dofollow",
+      "pricing": "free_with_badge",
+      "pricing_detail": "Free dofollow with TinyShelf badge, or optional small one-time fee",
+      "requirements": {
+        "registration": true,
+        "badge_required": true,
+        "captcha_or_2fa": false,
+        "no_ai_submission": false,
+        "typical_wait": "Instant AI review"
+      },
+      "bot_automation": "badge_then_auto",
+      "stars": 5,
+      "status": "active",
+      "verified_at": "2026-12-14",
+      "notes_en": "Sister directory promoted by TinyLaunch (DR 75). Offers AI autofill, instant review, and a free dofollow backlink when embedding the TinyShelf badge.",
+      "notes_zh": "TinyLaunch 官方推荐的姐妹目录站（DR 75），支持 AI 自动填充与即时审核，挂 TinyShelf 页脚徽章即可免费获 dofollow 外链。"
     }
   ]
 }

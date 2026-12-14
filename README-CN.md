@@ -10,7 +10,7 @@
 - **真实提交门槛与成本**（是否需注册、是否需挂页脚 Badge、是否有 CAPTCHA/2FA、是否禁 AI 提交、排队周期、是否已转付费墙）
 - **五星 ROI 综合评级**：综合 **收益（权重 + 属性 + 流量，占 60%）** 与 **提交成本/难度（费用 + 验证摩擦 + 通过率，占 40%）** 给出星级，方便新站快速照表提交。
 
-> **最近更新**：`2026-12-13` · **累计实测收录平台**：**48 个**（`★★★★★` 9 · `★★★★☆` 12 · `★★★☆☆` 11 · `★★☆☆☆` 12 · `★☆☆☆☆` 4）
+> **最近更新**：`2026-12-14` · **累计实测收录平台**：**49 个**（`★★★★★` 10 · `★★★★☆` 10 · `★★★☆☆` 11 · `★★☆☆☆` 14 · `★☆☆☆☆` 4）
 
 ---
 
@@ -35,18 +35,17 @@ DR 50–92、真免费或挂页脚 Badge 换取真 `dofollow` / 强首发流量�
 | ★★★★★ | [**AlternativeTo**](https://alternativeto.net/manage-apps/)<br>`alternativeto.net` | **82** | `dofollow` | 完全免费 | 需注册 · 验证码/2FA · 1–4 weeks moderation queue | 需人工 | 高权重且自带大量竞品替代词自然流量。需过人机验证登录，提交时务必关联头部竞品以吃替代搜索词。 |
 | ★★★★★ | [**Dang.ai**](https://dang.ai/submit)<br>`dang.ai` | **80–82** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · 3–4 weeks free queue | 挂标后自动 | 已实测跑通：官网页脚先挂官方 Badge，系统自动验链秒过并进入约 3–4 周免费 dofollow 排期。 |
 | ★★★★★ | [**SaaSHub**](https://www.saashub.com/services/submit)<br>`saashub.com` | **76–81** | `dofollow` | 完全免费 | 需注册 · 禁 AI 提交 · 1–2 weeks (faster with domain email) | 需人工 | 顶级真免费 dofollow SaaS 目录。明确禁止 AI 代理自动提交，建议创始人本人用域名邮箱手动提交以加速审核。 |
-| ★★★★★ | [**Uneed**](https://www.uneed.best/submit-a-tool)<br>`uneed.best` | **73–77** | `dofollow` | 免费排队 / 付费加速 | 需注册 · 验证码/2FA · Several weeks free queue | 需人工 | 高 DR 且独立开发社区流量真实的发布板。邮箱注册带 Turnstile / Google OAuth 需 2FA，需手动提交。 |
-| ★★★★★ | [**TinyLaunch**](https://www.tinylaunch.com/)<br>`tinylaunch.com` | **72–75** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · 验证码/2FA · 1–3 weeks free queue | 需人工 | 高 DR 独立开发发布板，挂 Badge 可免费获 dofollow；登录需本人确认 Google OAuth 2FA。 |
-| ★★★★★ | [**CodeHype**](https://www.codehype.ai/submit)<br>`codehype.ai` | **74** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · 验证码/2FA · 1–2 weeks | 需人工 | 高 DR AI 目录站，挂 Badge 可免费给 dofollow；提交页有 Cloudflare Turnstile 校验需手动过验。 |
-| ★★★★★ | [**BetterLaunch**](https://betterlaunch.app/)<br>`betterlaunch.app` | **~70** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | 审核快、提供专属 /p/<slug> 产品详情页；需在官网页脚保留 Featured 徽章。 |
+| ★★★★★ | [**Uneed**](https://www.uneed.best/submit-a-tool)<br>`uneed.best` | **73–77** | `条件 dofollow` | 免费排队 / 付费加速 | 需注册 · Several weeks free queue | 需人工 | DR 77 独立开发发布板（Google OAuth 可直接登录）。2026-12-14 实测：免费队列需排数月，上线日票分 <10 会永久移出免费队列，≥20 才给 dofollow，且部分产品无免费资格。 |
+| ★★★★★ | [**TinyLaunch**](https://www.tinylaunch.com/)<br>`tinylaunch.com` | **72–75** | `条件 dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · 1–3 weeks free queue | 挂标后自动 | 高 DR 独立开发发布板（Google OAuth 可直接登录）。2026-12-13 实测：每账号同一时间仅限 1 个免费排期，且需挂徽章并进前三才给 dofollow。 |
+| ★★★★★ | [**TinyShelf**](https://www.tinyshelf.co/)<br>`tinyshelf.co` | **75** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Instant AI review | 挂标后自动 | TinyLaunch 官方推荐的姐妹目录站（DR 75），支持 AI 自动填充与即时审核，挂 TinyShelf 页脚徽章即可免费获 dofollow 外链。 |
+| ★★★★★ | [**CodeHype**](https://www.codehype.ai/submit)<br>`codehype.ai` | **74** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Free queue (~5 months) / Plus $15 | 挂标后自动 | DR 74 发布平台（Google OAuth 可直接登录）。2026-12-14 实测跑通：需挂专属产品官方 SVG 徽章验证所有权即可免费解锁 dofollow，当前免费队列约排 5 个月。 |
+| ★★★★★ | [**BetterLaunch**](https://betterlaunch.app/)<br>`betterlaunch.app` | **~70** | `条件 dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | 审核快、提供专属 /p/<slug> 详情页。2026-12-13 实测：免费档现要求官网 DR ≥ 10、每账号限 3 个免费产品，且仅周榜前 3 名给 dofollow。 |
 | ★★★★☆ | [**Show HN (Hacker News)**](https://news.ycombinator.com/submit)<br>`news.ycombinator.com` | **92** | `条件 dofollow` | 完全免费 | 需注册 · 禁 AI 提交 · Instant (must earn upvotes) | 需人工 | 极高技术社区流量与自然二次外链杠杆（需达到一定点赞门槛才会去掉 nofollow），必须由创始人用真诚技术叙事发帖。 |
 | ★★★★☆ | [**Indie Hackers**](https://www.indiehackers.com/products)<br>`indiehackers.com` | **80–81** | `nofollow` | 完全免费 | 需注册 · 验证码/2FA · Instant | 需人工 | 极佳的品牌实体背书与独立开发者曝光阵地（支持建产品主页与公开建造帖），Google 登录需 2FA。 |
-| ★★★★☆ | [**Startup Fast**](https://startupfa.st/)<br>`startupfa.st` | **56–74** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | 热门独立开发目录（传统 DR 70–74，Ahrefs DR4 流量加权约 56），挂页脚徽章即可快速免费上线。 |
-| ★★★★☆ | [**SaaSFame**](https://saasfame.com/)<br>`saasfame.com` | **~72** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · 验证码/2FA · 1–2 weeks | 需人工 | 高 DR SaaS 目录站；提交受人机验证码限制，适合批量人工补交。 |
-| ★★★★☆ | [**Tap4 AI**](https://tap4.ai/submit)<br>`tap4.ai` | **61–72** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · 1–2 weeks | 挂标后自动 | 知名 AI 导航站，DR 扎实且有一定 AI 工具类自然搜索流量，支持互链免费提交。 |
-| ★★★★☆ | [**AI With Me**](https://aiwith.me/submit)<br>`aiwith.me` | **55–68** | `dofollow` | 免费（需挂 Badge） | 需挂徽章 · 1–2 weeks | 挂标后自动 | 老牌 AI 导航站，DR 长期稳定在 57–65 区间，支持页脚文字友链互换。 |
+| ★★★★☆ | [**Startup Fast**](https://startupfa.st/)<br>`startupfa.st` | **56–74** | `条件 dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | 高 DR 发布板，但 2026-12-13 实测免费档需同时满足「挂页脚徽章 + 发布日排名前 3」才给 dofollow。 |
+| ★★★★☆ | [**SaaSFame**](https://saasfame.com/)<br>`saasfame.com` | **~72** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · 1–2 weeks | 需人工 | DR 72 SaaS 目录（Google OAuth 可直接登录）。2026-12-14 实测：免费档提交前强制校验 Ahrefs DR ≥ 10，需永久挂徽章，审核周期最长 180 天。 |
+| ★★★★☆ | [**PitchWall (formerly BetaPage)**](https://pitchwall.co/submit)<br>`pitchwall.co` | **70** | `dofollow` | 完全免费 | 需注册 · 验证码/2FA · 30+ days free queue | 需人工 | 原 BetaPage 已更名为 PitchWall（pitchwall.co/submit）。2026-12-13 实测跑通：Free Launch 免费给 DR 70 dofollow 外链（审核 30 天+），仅支持 OAuth 登录（GitHub/Google 等）。 |
 | ★★★★☆ | [**SeeWhatNewAI**](https://www.seewhatnewai.com/)<br>`seewhatnewai.com` | **61–63** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | DR 61–63 的 AI 工具目录，挂官方徽章即可免费提交，流程顺畅。 |
-| ★★★★☆ | [**BetaPage / PitchWall**](https://betapage.co/submit-startup)<br>`betapage.co` | **53–58** | `dofollow` | 完全免费 | 需注册 · 验证码/2FA · 1–3 weeks | 需人工 | 老牌初创产品目录，不强制挂回链徽章，但带人机验证需手动提交。 |
 | ★★★★☆ | [**AIHeron (智鹭 AI 导航)**](https://www.aiheron.com/)<br>`aiheron.com` | **53–57** | `dofollow` | 免费（需挂 Badge） | 需挂徽章 · 1 week | 挂标后自动 | 中文头部 AI 导航站，权重不错且适合面向中文用户的 AI 产品做互链与引流。 |
 | ★★★★☆ | [**FWFW**](https://fwfw.app/)<br>`fwfw.app` | **52–55** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | 2026-12-13 实测 HTML 源码确认：/item/<slug> 详情页包含 3 条干净的真 dofollow 外链，诚信靠谱。 |
 | ★★★★☆ | [**AgentWork.Tools**](https://agentwork.tools/)<br>`agentwork.tools` | **~53** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | 垂直 AI 工具目录，参考 DR 约 53，支持轻量文字徽章互链。 |
@@ -98,6 +97,8 @@ DR 30–50 中等权重目录，以及 DR 90+ 但为 `nofollow` 的品牌档案 
 | 推荐星级 | 平台 | 参考 DR | 链接属性 | 费用模式 | 提交要求与周期 | 自动化 | 实测评价与避坑备注 |
 | :---: | --- | :---: | :---: | --- | --- | :---: | --- |
 | ★★☆☆☆ | [**SideProjectors**](https://www.sideprojectors.com/)<br>`sideprojectors.com` | **71–72** | `dofollow` | 强制付费 | 需注册 · Paid listing | 跳过（付费） | DR 较高（71–72），但 2026-12-10 实测已强制付费；零预算外链策略直接跳过。 |
+| ★★☆☆☆ | [**Tap4 AI**](https://tap4.ai/submit)<br>`tap4.ai` | **61–72** | `dofollow` | 强制付费 | 需注册 · 需挂徽章 · 1–2 weeks | 跳过（付费） | 2026-12-13 实测：主动提交已仅剩 $10（4000 credits）付费通道，无免费互链提交入口。 |
+| ★★☆☆☆ | [**AI With Me**](https://aiwith.me/submit)<br>`aiwith.me` | **55–68** | `dofollow` | 强制付费 | 需挂徽章 · 1–2 weeks | 跳过（付费） | 2026-12-13 实测：提交页仅剩付费选项（单次 $26.9 或包月 $39.9），已转付费墙。 |
 | ★★☆☆☆ | [**OpenTools.ai**](https://opentools.ai/friends/launch-tool)<br>`opentools.ai` | **55–68** | `dofollow` | 强制付费 | 需注册 · Paid subscription | 跳过（付费） | 2026-12-10 实测已转为付费订阅墙（明确要求付费订阅才能提交），从免费清单剔除。 |
 | ★★☆☆☆ | [**MicroLaunch**](https://microlaunch.net/submit)<br>`microlaunch.net` | **~65** | `dofollow` | 强制付费 | 需注册 · Paid launch | 跳过（付费） | 2026-12-10 实测提交入口直接跳转 /premium#pricing 付费页，无免费通道。 |
 | ★★☆☆☆ | [**Neeed Directory**](https://neeed.directory/)<br>`neeed.directory` | **45–60** | `dofollow` | 强制付费 | 需注册 · Paid review | 跳过（付费） | 2026-12-10 实测已转为付费提交。 |
