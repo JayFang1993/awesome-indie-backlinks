@@ -130,6 +130,8 @@ Unlike bloated 500-link spreadsheets full of dead domains and hidden paywalls, e
 
 > **Last updated**: `{data['updated_at']}` · **Total audited platforms**: **{len(dirs)}** (`★★★★★` {counts[5]} · `★★★★☆` {counts[4]} · `★★★☆☆` {counts[3]} · `★★☆☆☆` {counts[2]} · `★☆☆☆☆` {counts[1]})
 
+> **Field-tested in production with [VideoNote](https://vidtonote.com/)** — an indie AI SaaS that turns YouTube, Bilibili, TikTok & X videos into timestamped notes, transcripts and mind maps. Every directory here is continuously submitted to, re-checked (HTTP status + live `rel` attribute) and re-rated against VideoNote's real backlink profile, so the ratings reflect what actually happens to a brand-new indie domain — not what a directory's landing page promises.
+
 ---
 
 ## Quick Navigation
@@ -144,7 +146,7 @@ Unlike bloated 500-link spreadsheets full of dead domains and hidden paywalls, e
 
 ## 1. Top Recommended (T0 & T1)
 
-High-ROI platforms (DR 50–92) that are genuinely free or offer verified `dofollow` value in exchange for a clean footer badge.
+High-ROI platforms (DR 50–99) that are genuinely free or offer verified `dofollow` value in exchange for a clean footer badge.
 
 {render_table(t_top, "en")}
 
@@ -152,7 +154,7 @@ High-ROI platforms (DR 50–92) that are genuinely free or offer verified `dofol
 
 ## 2. Optional & Brand Citation Tier (T2)
 
-Useful secondary directories (DR 30–50) and high-DR `nofollow` brand/ecosystem citations for link-profile diversity.
+Useful secondary directories (DR 30–50), developer ecosystems (GitHub awesome lists, package registries, extension stores) and high-DR `nofollow` brand/entity citations for link-profile diversity.
 
 {render_table(t_mid, "en")}
 
@@ -168,7 +170,7 @@ Useful secondary directories (DR 30–50) and high-DR `nofollow` brand/ecosystem
 
 ## 4. Verified Paid-Wall Directories
 
-These directories frequently appear in "free directory" blog posts, but were **verified as paid-only** during live submissions (`2026-12-10`). Listed here so you don't waste time registering.
+These directories frequently appear in "free directory" blog posts, but were **verified as paid-only** during live submissions (`2026-12-10` – `2026-12-29`). Listed here so you don't waste time registering.
 
 {render_table(t_paid, "en")}
 
@@ -177,7 +179,7 @@ These directories frequently appear in "free directory" blog posts, but were **v
 ## 5. How to Use This Repo for Your Own Sites
 
 1. **Maintain one master directory list here** (`data/directories.json` → run `python3 scripts/generate_docs.py` to regenerate both READMEs).
-2. **Keep one submission tracker per product repo** using [templates/project-backlink-tracker-template.md](./templates/project-backlink-tracker-template.md) (e.g., `docs/seo/backlink-submissions.md`), recording submission date, account used, badge PR, approval status, live URL, and next audit date.
+2. **Keep one submission tracker per product repo** using [templates/project-backlink-tracker-template.md](./templates/project-backlink-tracker-template.md) (e.g., a `docs/seo/` tracker file), recording submission date, submission method, badge PR, approval status, live URL, and next audit date.
 3. **Prioritize in order**: `★★★★★` (all) → `★★★★☆` (verified `dofollow`) → selective `★★★☆☆`. Audit live backlinks 30 days after launch to prune any `404` or `nofollow` badge traps.
 
 ## Contributing
@@ -212,6 +214,8 @@ def build_readme_zh(data: dict) -> str:
 
 > **最近更新**：`{data['updated_at']}` · **累计实测收录平台**：**{len(dirs)} 个**（`★★★★★` {counts[5]} · `★★★★☆` {counts[4]} · `★★★☆☆` {counts[3]} · `★★☆☆☆` {counts[2]} · `★☆☆☆☆` {counts[1]}）
 
+> **全部基于 [VideoNote](https://vidtonote.com/) 真实产品持续实测** —— VideoNote 是一款独立开发的 AI SaaS，可将 YouTube、Bilibili、TikTok、X 视频一键转为带时间戳的 AI 笔记、逐字稿与思维导图。本库每个目录都以 VideoNote 为真实样本持续提交、回检（HTTP 状态 + 线上 `rel` 属性）并按其真实外链表现重新评级，反映的是一个全新独立站真实会遇到的结果，而不是目录落地页上的宣传承诺。
+
 ---
 
 ## 目录导航
@@ -226,7 +230,7 @@ def build_readme_zh(data: dict) -> str:
 
 ## 一、强烈推荐（T0 & T1 必交梯队）
 
-DR 50–92、真免费或挂页脚 Badge 换取真 `dofollow` / 强首发流量的最高 ROI 平台，所有新站建议优先打满这一组。
+DR 50–99、真免费或挂页脚 Badge 换取真 `dofollow` / 强首发流量的最高 ROI 平台，所有新站建议优先打满这一组。
 
 {render_table(t_top, "zh")}
 
@@ -234,7 +238,7 @@ DR 50–92、真免费或挂页脚 Badge 换取真 `dofollow` / 强首发流量�
 
 ## 二、可选补充与品牌背书（T2 梯队）
 
-DR 30–50 中等权重目录，以及 DR 90+ 但为 `nofollow` 的品牌档案 / 开源生态曝光渠道（用于丰富外链多样性与建立品牌实体信任）。
+DR 30–50 中等权重目录、开发者生态（GitHub Awesome 列表、包管理器、扩展商店），以及 DR 90+ 但为 `nofollow` 的品牌档案 / 实体背书渠道（用于丰富外链多样性与建立品牌实体信任）。
 
 {render_table(t_mid, "zh")}
 
@@ -250,7 +254,7 @@ DR 30–50 中等权重目录，以及 DR 90+ 但为 `nofollow` 的品牌档案 
 
 ## 四、实测已转为付费墙的站点
 
-以下平台在许多过时的「免费外链清单」里仍被标为免费，但已于 **`2026-12-10` 实测确认强制收费或跳转付费订阅墙**，集中列于此帮你省去逐个注册踩坑的时间。
+以下平台在许多过时的「免费外链清单」里仍被标为免费，但已于 **`2026-12-10` – `2026-12-29` 实测确认强制收费或跳转付费订阅墙**，集中列于此帮你省去逐个注册踩坑的时间。
 
 {render_table(t_paid, "zh")}
 
@@ -260,7 +264,7 @@ DR 30–50 中等权重目录，以及 DR 90+ 但为 `nofollow` 的品牌档案 
 
 推荐采用 **「1 个公共母库 + N 个业务仓台账」** 的双层管理模式：
 1. **公共母库（本仓库）**：只维护平台客观信息（DR、属性、要求、费用、五星评级与避坑记录），修改 `data/directories.json` 后执行 `python3 scripts/generate_docs.py` 自动同步中英双语榜单。
-2. **业务项目仓库台账**：在每个具体网站的代码仓中新建 `docs/seo/backlink-submissions.md`（直接复制 [templates/project-backlink-tracker-template.md](./templates/project-backlink-tracker-template.md)），从母库按星级从高到低拉取未提交站点，记录提交时间、使用账号、Badge PR、审核状态、上线详情页与复核日期。
+2. **业务项目仓库台账**：在每个具体网站的代码仓中新建一份 `docs/seo/` 外链台账（直接复制 [templates/project-backlink-tracker-template.md](./templates/project-backlink-tracker-template.md)），从母库按星级从高到低拉取未提交站点，记录提交时间、提交方式、Badge PR、审核状态、上线详情页与复核日期。
 3. **30 天回检清理机制**：外链上线 30 天后抽检一次详情页 HTTP 状态与 `rel` 属性，遇到 404 或单向 `nofollow` 及时移除页脚徽章并同步降级母库星级。
 
 ## 欢迎共建
