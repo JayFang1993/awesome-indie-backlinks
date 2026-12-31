@@ -10,7 +10,7 @@
 - **真实提交门槛与成本**（是否需注册、是否需挂页脚 Badge、是否有 CAPTCHA/2FA、是否禁 AI 提交、排队周期、是否已转付费墙）
 - **五星 ROI 综合评级**：综合 **收益（权重 + 属性 + 流量，占 60%）** 与 **提交成本/难度（费用 + 验证摩擦 + 通过率，占 40%）** 给出星级，方便新站快速照表提交。
 
-> **最近更新**：`2026-12-30` · **累计实测收录平台**：**99 个**（`★★★★★` 14 · `★★★★☆` 17 · `★★★☆☆` 30 · `★★☆☆☆` 27 · `★☆☆☆☆` 11）
+> **最近更新**：`2026-12-31` · **累计实测收录平台**：**112 个**（`★★★★★` 16 · `★★★★☆` 19 · `★★★☆☆` 31 · `★★☆☆☆` 33 · `★☆☆☆☆` 13）
 
 > **全部基于 [VideoNote](https://vidtonote.com/) 真实产品持续实测** —— VideoNote 是一款独立开发的 AI SaaS，可将 YouTube、Bilibili、TikTok、X 视频一键转为带时间戳的 AI 笔记、逐字稿与思维导图。本库每个目录都以 VideoNote 为真实样本持续提交、回检（HTTP 状态 + 线上 `rel` 属性）并按其真实外链表现重新评级，反映的是一个全新独立站真实会遇到的结果，而不是目录落地页上的宣传承诺。
 
@@ -32,6 +32,8 @@ DR 50–99、真免费或挂页脚 Badge 换取真 `dofollow` / 强首发流量�
 
 | 推荐星级 | 平台 | 参考 DR | 链接属性 | 费用模式 | 提交要求与周期 | 自动化 | 实测评价与避坑备注 |
 | :---: | --- | :---: | :---: | --- | --- | :---: | --- |
+| ★★★★★ | [**GitLab**](https://gitlab.com/users/sign_up)<br>`gitlab.com` | **92** | `dofollow` | 完全免费 | 需注册 · 验证码/2FA · Instant | 需人工 | 2026-12-31 实测：公开项目 README 中的链接为纯 `dofollow`。注册/登录有 Cloudflare 人机校验，需人工完成账号创建。 |
+| ★★★★★ | [**Read the Docs**](https://app.readthedocs.org)<br>`readthedocs.org` | **92** | `dofollow` | 完全免费 | 需注册 · Instant after first build | 需人工 | 2026-12-31 实测：托管文档页内的外链为纯 `dofollow`。通过 GitHub App 登录并导入带文档的公开仓库即可。 |
 | ★★★★★ | [**Dev.to**](https://dev.to/new)<br>`dev.to` | **91** | `dofollow` | 完全免费 | 需注册 · Instant publish | 可全自动 | 2026-12-24 两篇文章实测：正文上下文链接仅 `rel="noopener noreferrer"`，纯 `dofollow`、无需挂标。务必写真实工程实践文章，忌硬广。 |
 | ★★★★★ | [**Product Hunt**](https://www.producthunt.com/posts/new)<br>`producthunt.com` | **90–91** | `条件 dofollow` | 完全免费 | 需注册 · 验证码/2FA · Schedule exact launch day (PT) | 需人工 | 独立开发首发标杆平台：除了高权重外链，更重要的是带来真实种子用户、品牌搜索与几十家二次抓取目录的自然外链。 |
 | ★★★★★ | [**Slashdot Software**](https://slashdot.org/software/vendors/new)<br>`slashdot.org` | **90** | `dofollow` | 完全免费 | 需注册 · 验证码/2FA · Manual review | 需人工 | DR 90 免费 `dofollow` 软件目录（与 SourceForge 同一基础设施）。厂商注册页有 Cloudflare 校验，需创始人手动提交。 |
@@ -62,7 +64,9 @@ DR 50–99、真免费或挂页脚 Badge 换取真 `dofollow` / 强首发流量�
 | ★★★★☆ | [**AgentWork.Tools**](https://agentwork.tools/)<br>`agentwork.tools` | **~53** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | 垂直 AI 工具目录，参考 DR 约 53，支持轻量文字徽章互链。 |
 | ★★★★☆ | [**AIToolHunt**](https://aitoolhunt.co/)<br>`aitoolhunt.co` | **50–52** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | DR 50+ 的 AI 工具收录站，挂页脚 Listed 徽章即可免费收录。 |
 | ★★★★☆ | [**Grok Build Directory (formerly Cursor Directory)**](https://grok-build.directory/)<br>`grok-build.directory` | **~70+** | `dofollow` | 完全免费 | 需注册 · Instant | 可全自动 | 2026-12-20 实测：插件详情页 Homepage 锚点直链官网，无 `nofollow`。最适合 MCP Server、Agent 插件与开发者工具。 |
+| ★★★★☆ | [**Insidr.ai**](https://www.insidr.ai/submit-tools/)<br>`insidr.ai` | **~60+** | 未知 | 完全免费 | 免注册直交 · Editorial review | 可全自动 | 2026-12-31 实测：免费提交表单，免注册、无需挂徽章；上线前需人工编辑审核。 |
 | ★★★★☆ | [**llms-txt-hub (llmstxthub.com)**](https://github.com/thedaviddias/llms-txt-hub/pulls)<br>`llmstxthub.com` | **TBD (site) · GitHub 96** | `dofollow` | 完全免费 | 需注册 · Same-day to a few days | 可全自动 | 实测：PR 当天合并，llmstxthub.com 生成的详情页含 3 条仅 `rel="noopener noreferrer"` 的纯 `dofollow` 外链。前提是站点已发布 `/llms.txt`（顺带加成 GEO / AI 搜索）。 |
+| ★★★★☆ | [**Startup Buffer**](https://startupbuffer.com/site/submit)<br>`startupbuffer.com` | **~55+** | 未知 | 完全免费 | 免注册直交 · Review queue | 可全自动 | 2026-12-31 实测：2015 年上线的老牌创业目录，免费提交表单，免注册、无需挂徽章。 |
 
 ---
 
@@ -81,6 +85,7 @@ DR 30–50 中等权重目录、开发者生态（GitHub Awesome 列表、包管
 | ★★★☆☆ | [**GitHub: punkpeye/awesome-mcp-servers**](https://github.com/punkpeye/awesome-mcp-servers/pulls)<br>`github.com` | **96** | `nofollow` | 完全免费 | 需注册 · Weeks (large backlog) | 可全自动 | 最大的 MCP 列表（约 99k Star）。机器人检查要求先有 Glama 收录徽章、emoji 分类标签与合规命名，人工审核积压较长。 |
 | ★★★☆☆ | [**GitHub: Sagargupta16/awesome-mcp-servers**](https://github.com/Sagargupta16/awesome-mcp-servers/pulls)<br>`github.com` | **96** | `nofollow` | 完全免费 | 需注册 · ~1 day | 可全自动 | 实测：MCP Server PR 约 1 天合并。GitHub README 出链为 `nofollow`，定位生态曝光。 |
 | ★★★☆☆ | [**GitHub: TensorBlock/awesome-mcp-servers**](https://github.com/TensorBlock/awesome-mcp-servers/issues)<br>`github.com` | **96** | `nofollow` | 完全免费 | 需注册 · ~1 day | 可全自动 | 实测：提交 Issue 由维护者转为 PR 约 1 天合并，并同步展示到 tensorblock.co/mcp。 |
+| ★★★☆☆ | [**GitHub: YSGStudyHards/Awesome-Tools**](https://github.com/YSGStudyHards/Awesome-Tools)<br>`github.com` | **96** | `ugc nofollow` | 完全免费 | 需注册 · Usually merged within days | 可全自动 | 2026-12-31 实测：1.2k+ Star，维护者几乎每日合并在线工具/中文工具类 PR，适合开发者与效率工具曝光。 |
 | ★★★☆☆ | [**npm**](https://docs.npmjs.com/creating-and-publishing-unscoped-public-packages)<br>`npmjs.com` | **93** | 未知 | 完全免费 | 需注册 · 验证码/2FA · Instant | 可全自动 | 发布真正有用的包（SDK / CLI / MCP Server）并设置 `homepage` 与 `repository`，会自动镜像到 jsDelivr / unpkg / Socket / Snyk 带来额外实体提及；切忌发垃圾包。 |
 | ★★★☆☆ | [**Trustpilot**](https://business.trustpilot.com/)<br>`business.trustpilot.com` | **93** | 未知 | 完全免费 | 需注册 · 验证码/2FA · Instant after domain-email verification | 需人工 | 品牌信任实体而非外链收割。商家注册需产品域名邮箱激活 + reCAPTCHA，先开通域名邮箱。 |
 | ★★★☆☆ | [**About.me**](https://about.me/signup)<br>`about.me` | **90–92** | `nofollow` | 完全免费 | 需注册 · 验证码/2FA · Instant | 需人工 | DR 90+ 个人/品牌名片页，适合做新站品牌实体背书与外链比例平衡；注册需过验证码。 |
@@ -123,16 +128,20 @@ DR 30–50 中等权重目录、开发者生态（GitHub Awesome 列表、包管
 | ★★☆☆☆ | [**Pikkai**](https://pikkai.com/)<br>`pikkai.com` | **21–30** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | DR 仅 21–30 却需占首页页脚徽章位，仅适合 DR 0 冷启动初期过渡，后期建议精简。 |
 | ★★☆☆☆ | [**AISO Tools**](https://aisotools.com/)<br>`aisotools.com` | **28** | `nofollow` | 完全免费 | 免注册直交 · Instant publish | 可全自动 | 免注册即时免费上线；出链为 `rel="nofollow noopener"`，定位 AI 搜索可见度而非权重传递。 |
 | ★★☆☆☆ | [**Shipstry**](https://shipstry.com/)<br>`shipstry.com` | **~14** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | 2026 年新上线小目录（DR ~14），拉升权重作用极小，不建议占用宝贵的官网页脚徽章位。 |
+| ★★☆☆☆ | [**AIToolsClub**](https://aitoolsclub.com/)<br>`aitoolsclub.com` | **TBD** | 未知 | 完全免费 | 需注册 · Review queue | 需人工 | 2026-12-31 实测：免费提交，但仅接受公司域名邮箱，Gmail / Outlook / Yahoo 等邮箱会被拒绝。 |
 | ★★☆☆☆ | [**directory.llmstxt.cloud**](https://directory.llmstxt.cloud/)<br>`llmstxt.cloud` | **TBD** | 未知 | 完全免费 | 验证码/2FA · Manual | 需人工 | 免费 llms.txt 目录；提交页有 Cloudflare Turnstile 人机校验，仅能手动提交。 |
 | ★★☆☆☆ | [**OpenHunts**](https://openhunts.com/)<br>`openhunts.com` | **TBD** | 未知 | 免费排队 / 付费加速 | 需注册 · ~60 weeks free queue | 需人工 | 2026-12-24 实测：免费发布队列约 60 周（排到 2028 年），不付费加速的话直接跳过。 |
 | ★★☆☆☆ | [**SaaS Directory**](https://saasdirectory.dev/)<br>`saasdirectory.dev` | **Unranked / New** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | 较新的小型目录站，暂无稳定公开 DR 基准，优先级低。 |
+| ★★☆☆☆ | [**ToolPilot.ai**](https://www.toolpilot.ai/)<br>`toolpilot.ai` | **TBD** | 未知 | 免费（需挂 Badge） | 需挂徽章 · Review after badge check | 挂标后自动 | 2026-12-31 实测：免费档现强制要求在站点挂反向链接徽章才会审核，仅在接受互链时考虑。 |
 | ★☆☆☆☆ | [**GitHub: appcypher/awesome-mcp-servers**](https://github.com/appcypher/awesome-mcp-servers)<br>`github.com` | **96** | `nofollow` | 完全免费 | 需注册 · Archived | 需人工 | 2026-12-20 实测：仓库已归档（只读），无法再提交 PR。 |
 | ★☆☆☆☆ | [**GitHub: ComposioHQ/awesome-claude-skills**](https://github.com/ComposioHQ/awesome-claude-skills)<br>`github.com` | **96** | `nofollow` | 完全免费 | 需注册 · Closed to outside PRs | 需人工 | 2026-12-26 实测：自 2026-10 起限制外部创建 PR（无权限），暂不可提交。 |
+| ★☆☆☆☆ | [**GitHub: steven2358/awesome-generative-ai**](https://github.com/steven2358/awesome-generative-ai)<br>`github.com` | **96** | `ugc nofollow` | 完全免费 | 需注册 · 禁 AI 提交 · Manual PRs only | 需人工 | 2026-12-31 实测：自 2026-11-20 起维护者禁止自动化/机器人生成的 PR，仅考虑人工撰写的 PR。 |
 | ★☆☆☆☆ | [**IndexOf.AI**](https://indexof.ai/)<br>`indexof.ai` | **30–48** | 未知 | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Unreliable / listing dropped | 挂标后自动 | 🚨 避坑预警：2026-12-13 实测已提交的 /tool/videonote 返回 HTTP 404（页面失效/被删），切勿盲挂页脚回链白白导权。 |
 | ★☆☆☆☆ | [**make.rs**](https://make.rs/)<br>`make.rs` | **40** | `ugc nofollow` | 完全免费 | 需注册 · Registrations paused | 需人工 | 2026-12-28 实测：注册页提示“新注册暂停”，且站内出链本就是 `ugc nofollow`。 |
 | ★☆☆☆☆ | [**NewName.ai**](https://newname.ai/)<br>`newname.ai` | **3–4** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast | 挂标后自动 | DR 仅 3–4 却要求在官网挂回链徽章，对拉升权重几乎零收益且净流出权重，不建议提交。 |
 | ★☆☆☆☆ | [**DevHunt**](https://devhunt.org/)<br>`devhunt.org` | **TBD** | `nofollow` | 免费排队 / 付费加速 | 需注册 · Free queue → 2031 | 需人工 | 避坑（2026-12-24）：免费队列已排到 2031 年且免费档为 `nofollow`；`dofollow` 需付费 $49。 |
 | ★☆☆☆☆ | [**Flux AI Pro**](https://fluxai.pro/)<br>`fluxai.pro` | **Unranked / Low** | `dofollow` | 免费（需挂 Badge） | 需挂徽章 · Direct exchange | 需人工 | 非公开高权目录，偏小站互链，对 DR 拉升作用微弱，不推荐新站泛交。 |
+| ★☆☆☆☆ | [**Futurepedia**](https://www.futurepedia.io/submit-tool)<br>`futurepedia.io` | **TBD** | 未知 | 完全免费 | 免注册直交 · Submit page 404 | 需人工 | 2026-12-31 实测：公开的 `/submit-tool` 页面自 2026-12 起返回 404，暂无可用提交入口。 |
 | ★☆☆☆☆ | [**llmstxt.site**](https://llmstxt.site/)<br>`llmstxt.site` | **TBD** | 未知 | 完全免费 | 免注册直交 · Broken | 需人工 | 2026-12-26 实测：提交接口返回“后端配额超限”错误，无法提交。 |
 | ★☆☆☆☆ | [**PulseMCP**](https://www.pulsemcp.com/submit)<br>`pulsemcp.com` | **TBD** | 未知 | 完全免费 | 免注册直交 · Paused | 需人工 | 2026-12-20 实测：手动提交自 2026-09 起暂停，恢复前不要投入时间。 |
 | ★☆☆☆☆ | [**Smithery**](https://smithery.ai/)<br>`smithery.ai` | **TBD** | 未知 | 完全免费 | 需注册 · Discontinued | 需人工 | 2026-12-20 实测：已停止服务——MCP Proxy 于 10 月 31 日关停并入 Arcade，请从 MCP 提交清单中移除。 |
@@ -147,17 +156,21 @@ DR 30–50 中等权重目录、开发者生态（GitHub Awesome 列表、包管
 | :---: | --- | :---: | :---: | --- | --- | :---: | --- |
 | ★★☆☆☆ | [**Tap4 AI**](https://tap4.ai/submit)<br>`tap4.ai` | **61–72** | `dofollow` | 强制付费 | 需注册 · 需挂徽章 · 1–2 weeks | 跳过（付费） | 2026-12-13 实测：主动提交已仅剩 $10（4000 credits）付费通道，无免费互链提交入口。 |
 | ★★☆☆☆ | [**AI With Me**](https://aiwith.me/submit)<br>`aiwith.me` | **55–68** | `dofollow` | 强制付费 | 需挂徽章 · 1–2 weeks | 跳过（付费） | 2026-12-13 实测：提交页仅剩付费选项（单次 $26.9 或包月 $39.9），已转付费墙。 |
-| ★★☆☆☆ | [**OpenTools.ai**](https://opentools.ai/friends/launch-tool)<br>`opentools.ai` | **55–68** | `dofollow` | 强制付费 | 需注册 · Paid subscription | 跳过（付费） | 2026-12-10 实测已转为付费订阅墙（明确要求付费订阅才能提交），从免费清单剔除。 |
+| ★★☆☆☆ | [**OpenTools.ai**](https://opentools.ai/friends/launch-tool)<br>`opentools.ai` | **55–68** | `dofollow` | 强制付费 | 需注册 · Paid subscription | 跳过（付费） | 2026-12-31 复测：提交仍需付费订阅，从免费清单剔除。 |
 | ★★☆☆☆ | [**AITools.inc**](https://aitools.inc/)<br>`aitools.inc` | **66** | 未知 | 强制付费 | 需注册 · 24–48h after payment | 跳过（付费） | 2026-12-29 实测：已转纯付费，Stripe 一次性 $129，无免费入口。 |
 | ★★☆☆☆ | [**MicroLaunch**](https://microlaunch.net/submit)<br>`microlaunch.net` | **~65** | `dofollow` | 强制付费 | 需注册 · Paid launch | 跳过（付费） | 2026-12-24 复测：仍仅有付费发布套餐，提交入口依旧跳转 /premium#pricing。 |
 | ★★☆☆☆ | [**Neeed Directory**](https://neeed.directory/)<br>`neeed.directory` | **45–60** | `dofollow` | 强制付费 | 需注册 · Paid review | 跳过（付费） | 2026-12-10 实测已转为付费提交。 |
-| ★★☆☆☆ | [**Easy With AI**](https://easywithai.com/submit-tool/)<br>`easywithai.com` | **~58** | `dofollow` | 强制付费 | 免注册直交 · Paid review | 跳过（付费） | 2026-12-10 实测提交按钮已改为收费 $125，相对 DR 70+ 免费目录性价比极低。 |
+| ★★☆☆☆ | [**Easy With AI**](https://easywithai.com/submit-tool/)<br>`easywithai.com` | **~58** | `dofollow` | 强制付费 | 免注册直交 · Paid review | 跳过（付费） | 2026-12-31 复测：提交仍强制收费 $125，无免费通道，相对 DR 70+ 免费目录性价比极低。 |
 | ★★☆☆☆ | [**AI Tool Net**](https://www.aitoolnet.com/)<br>`aitoolnet.com` | **~57** | `dofollow` | 强制付费 | 需注册 · Paid review | 跳过（付费） | 不少旧外链清单仍标免费，但 2026-12-10 实测已转强制付费。 |
 | ★★☆☆☆ | [**Launching Next**](https://www.launchingnext.com/submit/)<br>`launchingnext.com` | **55–57** | `dofollow` | 强制付费 | 验证码/2FA · Paid review / long free backlog | 跳过（付费） | 2026-12-24 复测：付费加速为主，提交页还加了 Cloudflare Turnstile 人机校验；从免费池排除。 |
+| ★★☆☆☆ | [**AIxploria**](https://www.aixploria.com/)<br>`aixploria.com` | **TBD** | 未知 | 强制付费 | 免注册直交 · Paid review | 跳过（付费） | 2026-12-31 实测：仅付费（$99 / $299），从免费清单剔除。 |
 | ★★☆☆☆ | [**BetaList**](https://betalist.com/submit)<br>`betalist.com` | **TBD** | 未知 | 强制付费 | 需注册 · Paid review / long free backlog | 跳过（付费） | 2026-12-24 实测：无可用免费通道，仅付费发布审核；免费积压基本不可用。 |
 | ★★☆☆☆ | [**MCP Market**](https://mcpmarket.com/submit)<br>`mcpmarket.com` | **TBD** | 未知 | 强制付费 | 需注册 · Paid listing | 跳过（付费） | 2026-12-20 实测：仅付费提交（$29 一次性），无免费档。 |
 | ★★☆☆☆ | [**MCP.so**](https://mcp.so/submit)<br>`mcp.so` | **TBD** | 未知 | 强制付费 | 需注册 · Paid listing | 跳过（付费） | 2026-12-20 实测：仅付费提交（$69 / $99），尽管常被列入“免费 MCP 目录”。 |
-| ★☆☆☆☆ | [**That AI Collection**](https://www.thataicollection.com/)<br>`thataicollection.com` | **TBD** | `dofollow` | 强制付费 | 免注册直交 · Paid review | 跳过（付费） | 2026-12-10 实测强制收费 $25 且权重/流量偏弱，不建议提交。 |
+| ★★☆☆☆ | [**ToolAI.io**](https://toolai.io/)<br>`toolai.io` | **TBD** | 未知 | 强制付费 | 免注册直交 · Paid review | 跳过（付费） | 2026-12-31 实测：仅付费，一次性收费 $49，不建议提交。 |
+| ★★☆☆☆ | [**ToolDirectory.AI**](https://www.tooldirectory.ai/)<br>`tooldirectory.ai` | **TBD** | 未知 | 强制付费 | 免注册直交 · Paid review | 跳过（付费） | 2026-12-31 实测：提交需支付 $9.99，无免费通道，不建议提交。 |
+| ★★☆☆☆ | [**TopAI.tools**](https://topai.tools/submit)<br>`topai.tools` | **TBD** | 未知 | 强制付费 | 免注册直交 · Paid review | 跳过（付费） | 2026-12-31 实测：仅支持付费提交（$47 Fast Track / $229 Featured），从免费清单剔除。 |
+| ★☆☆☆☆ | [**That AI Collection**](https://www.thataicollection.com/)<br>`thataicollection.com` | **TBD** | `dofollow` | 强制付费 | 免注册直交 · Paid review | 跳过（付费） | 2026-12-31 复测：官网收录强制一次性收费 $25，配套 GitHub 仓库 `ai-collection` 关闭外部 PR，无免费通道，不建议提交。 |
 
 ---
 
