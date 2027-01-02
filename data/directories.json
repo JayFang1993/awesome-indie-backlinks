@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-02",
   "scoring_model": {
     "description": "5-star ROI rating combining SEO/traffic benefit (60%: DR authority + real link attribute + traffic) and submission cost/friction (40%: free vs badge vs paid + captcha/2FA/wait friction).",
     "tiers": {
@@ -22,10 +22,10 @@
       "dr_display": "83",
       "dr_min": 83,
       "dr_max": 83,
-      "dr_source": "Ahrefs (2026-12)",
-      "link_type": "dofollow_conditional",
+      "dr_source": "Ahrefs (2027-01)",
+      "link_type": "dofollow",
       "pricing": "free",
-      "pricing_detail": "Free listing; defaults to nofollow until the product page is claimed with an official domain email",
+      "pricing_detail": "Free listing; goes live as nofollow, then switches to pure dofollow once the product page is claimed/verified by the owner with an official domain email",
       "requirements": {
         "registration": true,
         "badge_required": false,
@@ -36,9 +36,9 @@
       "bot_automation": "manual_required",
       "stars": 4,
       "status": "active",
-      "verified_at": "2026-12-28",
-      "notes_en": "Reality check 2026-12: free listing goes live as `nofollow` by default. Claim the product page with an email on your own domain to unlock `dofollow`. Explicitly forbids AI-agent submission — submit manually as the founder.",
-      "notes_zh": "2026-12 实测纠偏：免费收录上线后默认 `nofollow`，需用产品官方域名邮箱认领产品页才解锁 `dofollow`。明确禁止 AI 代理提交，须创始人本人手动提交。"
+      "verified_at": "2027-01-02",
+      "notes_en": "Field-verified 2027-01-02: the free listing goes live as `nofollow` by default; after owner verification/claim (email on your own domain), the product detail page `Visit website` link becomes pure `dofollow` (`rel=\"\"`), DR 83. Still explicitly forbids AI-automated submission — submit manually as the founder.",
+      "notes_zh": "2027-01-02 实测：免费收录上线后默认 `nofollow`；用产品官方域名邮箱完成所有者验证/认领后，产品详情页 `Visit website` 链接变为纯 `dofollow`（`rel=\"\"`），DR 83。仍明确禁止 AI 自动化提交，须创始人本人手动提交。"
     },
     {
       "id": "alternativeto",
@@ -103,10 +103,10 @@
       "url": "https://fazier.com/",
       "submit_url": "https://fazier.com/submit",
       "category": "Indie Launchpad",
-      "dr_display": "80–85",
-      "dr_min": 80,
-      "dr_max": 85,
-      "dr_source": "FrogDR / DomainRank",
+      "dr_display": "86",
+      "dr_min": 86,
+      "dr_max": 86,
+      "dr_source": "Ahrefs (2026-12)",
       "link_type": "dofollow",
       "pricing": "free_with_badge",
       "pricing_detail": "Free launch queue with footer badge + 3 community comments",
@@ -120,9 +120,9 @@
       "bot_automation": "badge_then_auto",
       "stars": 5,
       "status": "active",
-      "verified_at": "2026-12-13",
-      "notes_en": "Verified live: leave 3 genuine product comments to unlock Verify Badge, then pick a free launch date for a high-DR dofollow listing.",
-      "notes_zh": "已实测跑通：注册后先发表 3 条有效产品评论解锁 Verify Badge，挂页脚徽章验链后即可免费预约上线日期拿高 DR dofollow。"
+      "verified_at": "2026-12-31",
+      "notes_en": "Field-verified 2026-12-31: listing is live and indexed in Ahrefs as a DR 86 pure `dofollow` backlink. Flow: leave 3 genuine product comments to unlock Verify Badge, add the footer badge, then pick a free launch date.",
+      "notes_zh": "2026-12-31 实测：上线后已被 Ahrefs 收录为 DR 86 纯 `dofollow` 外链。流程：注册后先发表 3 条有效产品评论解锁 Verify Badge，挂页脚徽章验链后即可免费预约上线日期。"
     },
     {
       "id": "product-hunt",

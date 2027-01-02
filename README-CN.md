@@ -10,7 +10,7 @@
 - **真实提交门槛与成本**（是否需注册、是否需挂页脚 Badge、是否有 CAPTCHA/2FA、是否禁 AI 提交、排队周期、是否已转付费墙）
 - **五星 ROI 综合评级**：综合 **收益（权重 + 属性 + 流量，占 60%）** 与 **提交成本/难度（费用 + 验证摩擦 + 通过率，占 40%）** 给出星级，方便新站快速照表提交。
 
-> **最近更新**：`2026-12-31` · **累计实测收录平台**：**112 个**（`★★★★★` 16 · `★★★★☆` 19 · `★★★☆☆` 31 · `★★☆☆☆` 33 · `★☆☆☆☆` 13）
+> **最近更新**：`2027-01-02` · **累计实测收录平台**：**112 个**（`★★★★★` 16 · `★★★★☆` 19 · `★★★☆☆` 31 · `★★☆☆☆` 33 · `★☆☆☆☆` 13）
 
 > **全部基于 [VideoNote](https://vidtonote.com/) 真实产品持续实测** —— VideoNote 是一款独立开发的 AI SaaS，可将 YouTube、Bilibili、TikTok、X 视频一键转为带时间戳的 AI 笔记、逐字稿与思维导图。本库每个目录都以 VideoNote 为真实样本持续提交、回检（HTTP 状态 + 线上 `rel` 属性）并按其真实外链表现重新评级，反映的是一个全新独立站真实会遇到的结果，而不是目录落地页上的宣传承诺。
 
@@ -37,8 +37,8 @@ DR 50–99、真免费或挂页脚 Badge 换取真 `dofollow` / 强首发流量�
 | ★★★★★ | [**Dev.to**](https://dev.to/new)<br>`dev.to` | **91** | `dofollow` | 完全免费 | 需注册 · Instant publish | 可全自动 | 2026-12-24 两篇文章实测：正文上下文链接仅 `rel="noopener noreferrer"`，纯 `dofollow`、无需挂标。务必写真实工程实践文章，忌硬广。 |
 | ★★★★★ | [**Product Hunt**](https://www.producthunt.com/posts/new)<br>`producthunt.com` | **90–91** | `条件 dofollow` | 完全免费 | 需注册 · 验证码/2FA · Schedule exact launch day (PT) | 需人工 | 独立开发首发标杆平台：除了高权重外链，更重要的是带来真实种子用户、品牌搜索与几十家二次抓取目录的自然外链。 |
 | ★★★★★ | [**Slashdot Software**](https://slashdot.org/software/vendors/new)<br>`slashdot.org` | **90** | `dofollow` | 完全免费 | 需注册 · 验证码/2FA · Manual review | 需人工 | DR 90 免费 `dofollow` 软件目录（与 SourceForge 同一基础设施）。厂商注册页有 Cloudflare 校验，需创始人手动提交。 |
+| ★★★★★ | [**Fazier**](https://fazier.com/submit)<br>`fazier.com` | **86** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · 3–5 weeks scheduled launch | 挂标后自动 | 2026-12-31 实测：上线后已被 Ahrefs 收录为 DR 86 纯 `dofollow` 外链。流程：注册后先发表 3 条有效产品评论解锁 Verify Badge，挂页脚徽章验链后即可免费预约上线日期。 |
 | ★★★★★ | [**Twelve.tools**](https://twelve.tools/)<br>`twelve.tools` | **86** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Days (badge check) | 挂标后自动 | 2026-12-26 实测：详情页 3 条外链仅 `rel="noopener"`，纯 `dofollow`。精选每日工具目录，先在页脚挂官方浅色徽章再提交。 |
-| ★★★★★ | [**Fazier**](https://fazier.com/submit)<br>`fazier.com` | **80–85** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · 3–5 weeks scheduled launch | 挂标后自动 | 已实测跑通：注册后先发表 3 条有效产品评论解锁 Verify Badge，挂页脚徽章验链后即可免费预约上线日期拿高 DR dofollow。 |
 | ★★★★★ | [**AlternativeTo**](https://alternativeto.net/manage-apps/)<br>`alternativeto.net` | **82** | `dofollow` | 完全免费 | 需注册 · 验证码/2FA · 1–4 weeks moderation queue | 需人工 | 高权重且自带大量竞品替代词自然流量。需过人机验证登录，提交时务必关联头部竞品以吃替代搜索词。 |
 | ★★★★★ | [**Dang.ai**](https://dang.ai/submit)<br>`dang.ai` | **80–82** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · 3–4 weeks free queue | 挂标后自动 | 已实测跑通：官网页脚先挂官方 Badge，系统自动验链秒过并进入约 3–4 周免费 dofollow 排期。 |
 | ★★★★★ | [**Findly.tools**](https://findly.tools/)<br>`findly.tools` | **82** | `dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · ~1 week (auto-publishes after badge re-verification) | 挂标后自动 | 2026-12-29 实测：DR 82。首页挂官方徽章并被后台检测到后，免费档给 1 条 `dofollow`（部署后记得清 CDN 缓存）；$29 一次性可免挂标。 |
@@ -49,7 +49,7 @@ DR 50–99、真免费或挂页脚 Badge 换取真 `dofollow` / 强首发流量�
 | ★★★★★ | [**BetterLaunch**](https://betterlaunch.app/)<br>`betterlaunch.app` | **~70** | `条件 dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | 审核快、提供专属 /p/<slug> 详情页。2026-12-13 实测：免费档现要求官网 DR ≥ 10、每账号限 3 个免费产品，且仅周榜前 3 名给 dofollow。 |
 | ★★★★★ | [**Codeberg**](https://codeberg.org/repo/create)<br>`codeberg.org` | **78+** | `dofollow` | 完全免费 | 需注册 · Instant | 可全自动 | 非营利 FOSS 代码托管平台，几乎零垃圾内容。镜像一个开源仓库（SDK / CLI / MCP Server）并填写 Website 字段，实测纯 `dofollow`、无需挂标。 |
 | ★★★★☆ | [**Show HN (Hacker News)**](https://news.ycombinator.com/submit)<br>`news.ycombinator.com` | **92** | `条件 dofollow` | 完全免费 | 需注册 · 禁 AI 提交 · Instant (must earn upvotes) | 需人工 | 极高技术社区流量与自然二次外链杠杆（需达到一定点赞门槛才会去掉 nofollow），必须由创始人用真诚技术叙事发帖。 |
-| ★★★★☆ | [**SaaSHub**](https://www.saashub.com/services/submit)<br>`saashub.com` | **83** | `条件 dofollow` | 完全免费 | 需注册 · 禁 AI 提交 · 1–2 weeks (indexed by Ahrefs ~1 week after going live) | 需人工 | 2026-12 实测纠偏：免费收录上线后默认 `nofollow`，需用产品官方域名邮箱认领产品页才解锁 `dofollow`。明确禁止 AI 代理提交，须创始人本人手动提交。 |
+| ★★★★☆ | [**SaaSHub**](https://www.saashub.com/services/submit)<br>`saashub.com` | **83** | `dofollow` | 完全免费 | 需注册 · 禁 AI 提交 · 1–2 weeks (indexed by Ahrefs ~1 week after going live) | 需人工 | 2027-01-02 实测：免费收录上线后默认 `nofollow`；用产品官方域名邮箱完成所有者验证/认领后，产品详情页 `Visit website` 链接变为纯 `dofollow`（`rel=""`），DR 83。仍明确禁止 AI 自动化提交，须创始人本人手动提交。 |
 | ★★★★☆ | [**Glama MCP Registry**](https://glama.ai/mcp/servers)<br>`glama.ai` | **82** | `ugc nofollow` | 完全免费 | 需注册 · 1–3 days indexing | 可全自动 | 超大 MCP Server 收录库（`ugc nofollow`）。仓库补 `Dockerfile` + `glama.json` 可拿 A 级质量分；Glama 收录是 99k Star 的 punkpeye/awesome-mcp-servers 的硬性前置条件。 |
 | ★★★★☆ | [**Indie Hackers**](https://www.indiehackers.com/products)<br>`indiehackers.com` | **80–81** | `nofollow` | 完全免费 | 需注册 · 验证码/2FA · Instant | 需人工 | 极佳的品牌实体背书与独立开发者曝光阵地（支持建产品主页与公开建造帖），Google 登录需 2FA。 |
 | ★★★★☆ | [**Startup Fast**](https://startupfa.st/)<br>`startupfa.st` | **56–74** | `条件 dofollow` | 免费（需挂 Badge） | 需注册 · 需挂徽章 · Fast (days) | 挂标后自动 | 高 DR 发布板，但 2026-12-13 实测免费档需同时满足「挂页脚徽章 + 发布日排名前 3」才给 dofollow。 |
